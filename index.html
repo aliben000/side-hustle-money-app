@@ -180,7 +180,7 @@ tr.click{cursor:pointer}tr.click:hover td{background:var(--card2)}
     while (y < ey || (y === ey && m <= em)) {
       if (dueInMonth(b, m)) {
         const d = onDay(y, m, b.day);
-        if (d >= from && d <= to && (!b.since || d >= b.since.slice(0, 8) + '01')) out.push(d);
+        if (d >= from && d <= to && (!b.since || d >= b.since)) out.push(d);
       }
       m++; if (m > 12) { m = 1; y++; }
     }
